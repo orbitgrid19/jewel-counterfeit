@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jewel Counterfeit</string>
+
+    <string name="brand_title">JEWEL COUNTERFEIT</string>
+    <string name="brand_subtitle">COURT ASSAY COMMISSION</string>
+    <string name="loader_caption">CALIBRATING INSTRUMENTS</string>
+
+    <string name="menu_tagline">THREE TESTS. FIVE SAMPLES. ONE SIGNATURE.</string>
+    <string name="menu_no_record">NO COMMISSION ON RECORD YET</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_catalog">CATALOG</string>
+    <string name="cta_rules">GAME RULES</string>
+    <string name="cta_go">GO</string>
+    <string name="cta_play_again">PLAY AGAIN</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_back">BACK</string>
+    <string name="cta_resume">RESUME</string>
+
+    <string name="stat_best_score">BEST SCORE</string>
+    <string name="stat_cases_solved">CASES SOLVED</string>
+    <string name="stat_accuracy">ACCURACY</string>
+    <string name="stat_charges">CHARGES</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_streak">SEAL STREAK</string>
+    <string name="stat_charges_saved">CHARGES SAVED</string>
+
+    <string name="header_case">CASE %1$d · %2$s</string>
+    <string name="header_sample">SAMPLE %1$d OF %2$d</string>
+
+    <string name="label_claimed">CLAIMED ON THE TAG</string>
+    <string name="empty_no_instrument">NO INSTRUMENT HAS TOUCHED THIS STONE</string>
+    <string name="hint_cite">TAP A READING TO CITE IT AS EVIDENCE</string>
+    <string name="shortlist_label">CONSISTENT WITH</string>
+    <string name="shortlist_count">%1$d MATERIALS</string>
+
+    <string name="caption_select_instrument">SELECT AN INSTRUMENT</string>
+    <string name="caption_ready">ONE CHARGE PER READING</string>
+    <string name="caption_no_charges">NO CHARGES LEFT - FILE YOUR VERDICTS</string>
+    <string name="caption_resolved">VERDICT ALREADY FILED ON THIS STONE</string>
+    <string name="caption_all_tested">THIS STONE IS FULLY TESTED</string>
+    <string name="caption_case_closed">THE CASE IS CLOSED</string>
+
+    <string name="verdict_genuine">GENUINE</string>
+    <string name="verdict_fake">FAKE</string>
+    <string name="verdict_none">NOT FILED</string>
+
+    <string name="pause_title">CASE SUSPENDED</string>
+    <string name="pause_filed">VERDICTS FILED: %1$d</string>
+    <string name="pause_charges">CHARGES LEFT: %1$d</string>
+    <string name="pause_seals">SEALS INTACT: %1$d</string>
+
+    <string name="outcome_sealed">SEAL OF THE COURT</string>
+    <string name="outcome_filed">REPORT FILED</string>
+    <string name="outcome_revoked">COMMISSION REVOKED</string>
+    <string name="outcome_line_sealed">THE COURT ACCEPTS YOUR FINDINGS</string>
+    <string name="outcome_line_filed">SOME STONES SLIPPED PAST YOU</string>
+    <string name="outcome_line_revoked">THE BENCH IS CLOSED TO YOU</string>
+
+    <string name="report_title">CASE REPORT</string>
+    <string name="report_claim">CLAIMED: %1$s</string>
+    <string name="report_truth">TRUTH: %1$s</string>
+    <string name="report_evidenced">EVIDENCED</string>
+    <string name="report_instinct">ON INSTINCT</string>
+    <string name="report_new_record">NEW PERSONAL BEST</string>
+    <string name="report_best">BEST COMMISSION ON RECORD: %1$s</string>
+    <string name="report_empty">FILE A VERDICT TO OPEN YOUR RECORD</string>
+
+    <string name="catalog_title">MATERIAL CATALOG</string>
+    <string name="catalog_filter_all">ALL</string>
+    <string name="catalog_filter_consistent">CONSISTENT ONLY</string>
+    <string name="catalog_numbers">SG %1$s · MOHS %2$s</string>
+    <string name="catalog_ruled_out">RULED OUT BY %1$s</string>
+    <string name="catalog_empty">NO KNOWN MATERIAL FITS THESE READINGS - THE STONE IS SYNTHETIC</string>
+    <string name="tab_materials">MATERIALS</string>
+    <string name="tab_rules">RULES</string>
+
+    <string name="rules_title">HOW A VERDICT IS JUDGED</string>
+    <string name="rule_one">A FAKE CAN PASS ONE TEST</string>
+    <string name="rule_two">EVERY CHARGE IS SPENT FOREVER</string>
+    <string name="rule_three">CITE A READING TO BACK A VERDICT</string>
+    <string name="rule_four">THREE WRONG VERDICTS CLOSE THE CASE</string>
+
+    <string name="inst_weigh">WEIGH</string>
+    <string name="inst_scratch">SCRATCH</string>
+    <string name="inst_polarize">POLARIZE</string>
+    <string name="mark_weigh">[W]</string>
+    <string name="mark_scratch">[S]</string>
+    <string name="mark_polarize">[P]</string>
+    <string name="measures_weigh">SPECIFIC GRAVITY OF THE STONE</string>
+    <string name="measures_scratch">MOHS HARDNESS OF THE SURFACE</string>
+    <string name="measures_polarize">OPTICAL CHARACTER UNDER POLARISED LIGHT</string>
+    <string name="thresholds_weigh">LIGHT BELOW 2.60 · MEDIUM 2.60-3.30 · MEDIUM-HEAVY 3.31-3.80 · HEAVY 3.81-4.50 · VERY HEAVY ABOVE 4.50</string>
+    <string name="thresholds_scratch">SOFT BELOW 6.0 · FIRM 6.0-7.9 · HARD 8.0-9.4 · SUPREME 9.5 AND ABOVE</string>
+    <string name="thresholds_polarize">SINGLY · DOUBLY · AGGREGATE</string>
+
+    <string name="band_w_light">LIGHT</string>
+    <string name="band_w_medium">MEDIUM</string>
+    <string name="band_w_medium_heavy">MEDIUM-HEAVY</string>
+    <string name="band_w_heavy">HEAVY</string>
+    <string name="band_w_very_heavy">VERY HEAVY</string>
+    <string name="band_s_soft">SOFT</string>
+    <string name="band_s_firm">FIRM</string>
+    <string name="band_s_hard">HARD</string>
+    <string name="band_s_supreme">SUPREME</string>
+    <string name="band_p_singly">SINGLY REFRACTIVE</string>
+    <string name="band_p_doubly">DOUBLY REFRACTIVE</string>
+    <string name="band_p_aggregate">AGGREGATE</string>
+
+    <string name="mat_diamond">DIAMOND</string>
+    <string name="mat_moissanite">MOISSANITE</string>
+    <string name="mat_cubic_zirconia">CUBIC ZIRCONIA</string>
+    <string name="mat_amethyst">AMETHYST QUARTZ</string>
+    <string name="mat_ruby">RUBY CORUNDUM</string>
+    <string name="mat_red_spinel">RED SPINEL</string>
+    <string name="mat_almandine_garnet">ALMANDINE GARNET</string>
+    <string name="mat_emerald">EMERALD BERYL</string>
+    <string name="mat_peridot">PERIDOT</string>
+    <string name="mat_green_paste_glass">GREEN PASTE GLASS</string>
+    <string name="mat_sapphire">SAPPHIRE CORUNDUM</string>
+    <string name="mat_blue_topaz">BLUE TOPAZ</string>
+    <string name="mat_natural_pearl">NATURAL PEARL</string>
+    <string name="mat_imitation_pearl">IMITATION PEARL</string>
+
+    <string name="clue_swirled_bubbles">SWIRLED BUBBLES UNDER THE GIRDLE</string>
+    <string name="clue_razor_facets">RAZOR-SHARP FACET JUNCTIONS, NO WEAR</string>
+    <string name="clue_silk_inclusions">SILK INCLUSIONS IN THE CROWN</string>
+    <string name="clue_jardin_flecks">JARDIN FLECKS THROUGHOUT</string>
+    <string name="clue_glassy_even">GLASSY, TOO-EVEN SURFACE</string>
+    <string name="clue_basal_cleavage">SLIGHT BASAL CLEAVAGE FLASH</string>
+    <string name="clue_even_colour">EVEN COLOUR, NO GROWTH BANDING</string>
+    <string name="clue_natural_wear">NATURAL WEAR ON THE GIRDLE</string>
+
+    <string name="rank_apprentice">APPRENTICE</string>
+    <string name="rank_appraiser">APPRAISER</string>
+    <string name="rank_court_assayer">COURT ASSAYER</string>
+
+    <string name="mark_intact">✓</string>
+    <string name="mark_spent">✗</string>
+    <string name="mark_rank">★</string>
+    <string name="mark_cite">·</string>
+
+    <string name="cd_logo">Court assay crest</string>
+    <string name="cd_home">Return to menu</string>
+    <string name="cd_pause">Suspend the case</string>
+    <string name="cd_seals">%1$d of %2$d credibility seals intact</string>
+    <string name="cd_cited">cited as evidence</string>
+    <string name="cd_not_cited">not cited as evidence</string>
+    <string name="cd_instrument_used">already used on this sample</string>
+    <string name="cd_instrument_ready">ready to run on this sample</string>
+    <string name="cd_sample_resolved">verdict filed</string>
+    <string name="cd_sample_pending">awaiting a verdict</string>
+</resources>
